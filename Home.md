@@ -30,7 +30,8 @@ def run(self, IMG_DIR):
 ```
 
 License
-=======
+----------
+
 ```
 MIT License
 
