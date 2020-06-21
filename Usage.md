@@ -26,3 +26,5 @@ img, masked_image, label_type, label, score, complete = model.run(IMG_DIR='Image
 for x in masked_image:
     x.show()
 ```
+
+![ex2](https://user-images.githubusercontent.com/44195740/82737653-85cca980-9d6d-11ea-9338-a73fa027d621.png)
